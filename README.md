@@ -1,3 +1,5 @@
+![Hatsune Miku wallpaper preview](assets/loading.jpg)
+
 # Hatsune Miku
 
 A Blue Archive web wallpaper for Wallpaper Engine.
